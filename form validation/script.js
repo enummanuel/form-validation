@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Validate Message
       if (messageInput.value.trim() === "") {
-        messageError.innerText = "Please enter a message";
+        messageError.innerText = "Please enter a message!";
         messageInput.classList.add("input-error");
         isValid = false;
       }
